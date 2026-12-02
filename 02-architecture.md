@@ -2,33 +2,35 @@
 
 ## 1. Shape of System
 
-CampusKeke will use a modular monolithic architecture. The system will operate as one application with separate sections for users, Keke drivers and administrators.
+For CampusKeke, we plan to use a modular monolithic architecture. This means that the system will be built as one application, it will have different sections for students, Keke drivers and administrators.
 
-This approach is suitable because the project is designed for Babcock University and does not initially require several independent applications.
+We chose this because the project is meant to serve Babcock University Students and Babcock University itself. Having everything in one application will make it easier for us to develop and manage the system.
 
 ## 2. Database Decision
 
-The proposed database for CampusKeke is MySQL.
+We plan to use MySQL as the database for CampusKeke.
 
-MySQL will store user details, driver information, reported locations, availability status and account approval records.
+It will be used to keep records such as user details, driver information, the locations reported by drivers, their availability and whether their accounts have been approved by an administrator.
 
-The database will be hosted online so that users can access updated information through the application using different devices. The group will select a suitable hosting provider during implementation.
+We intend to host the database online so that the application can access the information from different devices. We will decide on the hosting provider when we begin implementation.
 
 ## 3. Buy vs Build
 
-### What we will use
+### What we plan to use
 
-- MySQL for database management.
-- An existing web hosting service for deployment.
-- Existing development tools for writing and testing the application.
+- MySQL to manage and store the application's data.
+- An existing web hosting service to make the application available online.
+- Development tools to write, test and maintain our code.
 
-### What we will build
+### What we plan to build
 
-- User registration and login.
-- Driver registration.
-- Driver availability updates.
-- Driver location updates.
-- Administrator approval of driver accounts.
-- Display of available Keke drivers.
+Our group will develop the main features of CampusKeke, which are:
 
-The group will develop these features because they are the main functions of CampusKeke and are designed around the transportation needs of Babcock University.
+- Registration and login for users.
+- Registration for Keke drivers.
+- A feature for drivers to update their availability.
+- A feature for drivers to report their current location.
+- An admin section for approving driver accounts.
+- A page where users can view available Keke drivers.
+
+We decided to build these features ourselves because they are the main things the CampusKeke system needs to do for Babcock University.
